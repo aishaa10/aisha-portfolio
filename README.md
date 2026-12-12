@@ -1,22 +1,50 @@
 # Aisha Tijani — Developer Portfolio
 
-A responsive, pastel editorial-style portfolio built with plain HTML, CSS and JavaScript. It currently highlights Atelier (React storefront + Express API), HedgeNest, SAGE LMS and a CNN-LSTM brain cancer classification repository.
+A responsive, pastel editorial-style developer portfolio built with HTML, CSS and JavaScript.
 
-## Preview locally
-Open `index.html` in your browser.
+**Live portfolio:** https://aisha-portfolio-murex.vercel.app  
+**GitHub:** https://github.com/aishaa10
 
-## Publish quickly
-This is a static site, so it does not need a build step.
-1. Create a new GitHub repository (for example `aisha-portfolio`).
-2. Upload `index.html`, `styles.css`, and `script.js` to the repository root.
-3. In the repository, go to Settings → Pages.
-4. Under Build and deployment, choose Deploy from a branch, select `main` and `/ (root)`, then Save.
-5. GitHub Pages will provide a public URL after deployment.
+## Portfolio structure
 
-You can also deploy the folder using Netlify Drop or a static hosting provider.
+The homepage introduces my background, toolkit, selected work, experience and contact details. Each featured project has a dedicated case-study page with a more detailed explanation of its scope, implementation and current status.
 
-## Before sending it to employers, verify these details
-- Confirm the LinkedIn URL in `index.html` is your exact public profile URL.
-- Add a live Atelier URL if you deploy the project.
-- Review the skills and experience wording so it accurately reflects what you are comfortable discussing.
-- Consider adding project screenshots when you have time.
+| Project | Case study | Source |
+| --- | --- | --- |
+| Atelier — full-stack e-commerce application | [atelier.html](atelier.html) | [Frontend](https://github.com/aishaa10/webapp-frontend) · [Backend](https://github.com/aishaa10/backend-app) |
+| HedgeNest — collaborative frontend contributions | [hedgenest.html](hedgenest.html) | [Frontend repository](https://github.com/hedgeNestOfficial/HedgeNest_ReactFile) |
+| SAGE LMS — learning platform internship | [sage-lms.html](sage-lms.html) | [Frontend repository](https://github.com/aishaa10/sage-frontend) |
+| Brain MRI classification — CNN-LSTM | [brain-cancer-classification.html](brain-cancer-classification.html) | [Source repository](https://github.com/aishaa10/brain_cancer_classification_using_cnn-lstm) |
+
+## Built with
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts (DM Sans and Playfair Display)
+
+## Run locally
+
+This is a static website and does not require a package installation or build step.
+
+1. Clone this repository.
+2. Open `index.html` in a browser, or serve the folder with a local static server.
+3. Select a project from the homepage to open its detailed case study.
+
+## Project documentation principles
+
+The case studies distinguish between implemented features, collaborative contributions and ongoing work. They describe repository evidence and avoid presenting unverified deployment status, model performance or backend integration as completed outcomes.
+
+## Before sharing
+
+- Confirm that the LinkedIn profile URL in `index.html` is the correct public URL.
+- Add screenshots from the actual applications where available.
+- Update SAGE LMS as API/backend work progresses.
+- For Atelier, complete deployment and end-to-end verification before describing it as a production-ready live store.
+- Keep credentials, environment files and private project data out of public repositories.
+
+## Contact
+
+- Email: aishatejay@gmail.com
+- GitHub: https://github.com/aishaa10
+- LinkedIn: https://www.linkedin.com/in/tijani-aisha/
